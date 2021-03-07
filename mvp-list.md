@@ -13,14 +13,15 @@ Jaunt, an AirBnb clone, operates an online marketplace for lodging that allows u
 ## 4. Listings (03//2021, days)
 * Logged in users can 'like' / 'watch' current listings
 * Specifies:
-> * Dates Available
-> * Dates Available
-> * Dates Available
-> * Dates Available
+> * Dates Available (Check in & Check Out)
+> * Guests
+> * Photos
+> * Reviews
+> * Amenities
+* Button to book Listing
 The like count is displayed for each chirp
-## 5. Dashboard and Profile (03//2021,  day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-## 6. Search Users (03//2021, 0 day)
-Users can search for other users through text to see that user's profile
+## 5. Integrate Listings Near You (03//2021,  day)
+* Maps to display nearby & available listings
+## 6. Search Listings (03//2021, 0 day)
+* Users can search for listings based off of dates, location, etc.
 ## 7. Production README (03//2021,  days)
