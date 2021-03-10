@@ -16,59 +16,35 @@
             1: {
                 id: 1,
                 listing: "20 Room Mansion",
-                listing: "20 Room Mansion",
-                listing: "20 Room Mansion",
-                listing: "20 Room Mansion",
+                adress: "10 Hill Rd",
+                city: "Los Angeles",
+                country: "United States",
+                zipCode: 90210,
+                price: 3,500,
+                description: "private 20 room mansion with housekeeping and private chef"
             }
-        },
-
-        channels: {
-            1: {
-                id: 1,
-                name: "#2020-12-28-cohort",
-                ownerId: 1,
-                private: false,
-                dm: false 
-            }
-        },
-
-        channelSubscriptions: {
-            1: {
-                id: 1,
-                subscriberId: 1,
-                channelId: 1
-            }
-        },
-
-        privateChannelInvitations: {
-            1: {
-                id: 1,
-                invitee_id: 1,
-                channel_id: 2
-            }
-        },
-
-        dmSessions: {
-            1: {
-                name: "1.2",
-                user1Id: 1,
-                user2Id: 2
-            }
-        },
-
-        messages: {
-            1: {
-                body: "Cool channel!",
-                messageableId: 1,
-                messageableType: "channel"
-            },
-
             2: {
-                body: "Hi!",
-                messageableId: 1,
-                messageableType: "dm"
+                id: 2,
+                listing: "2 Room Duplex",
+                adress: "20 Beatles Rd",
+                city: "Beverley Hills",
+                country: "United States",
+                zipCode: 90210,
+                price: 1,500,
+                description: "2 Bedroom duplex in prime Beverley Hills"
             }
-        }
+        },
+
+        Reservations: {
+            1: {
+                id: 1,
+                listingId: 2,
+                begDate: 03/21/21,
+                endDate: 03/26/21,
+                numOfGuests: 2,
+            }
+        },
+
     },
 
     ui: {
