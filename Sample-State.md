@@ -21,7 +21,7 @@
                 country: "United States",
                 zipCode: 90210,
                 price: 3,500,
-                description: "private 20 room mansion with housekeeping and private chef"
+                description: "private 20 room mansion with housekeeping and private chef",
             }
             2: {
                 id: 2,
@@ -31,7 +31,7 @@
                 country: "United States",
                 zipCode: 90210,
                 price: 1,500,
-                description: "2 Bedroom duplex in prime Beverley Hills"
+                description: "2 Bedroom duplex in prime Beverley Hills",
             }
         },
 
